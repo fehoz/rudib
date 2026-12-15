@@ -1,0 +1,4 @@
+[project]
+name = "rudib"
+version = "0.1.0"
+description = "rudib: compact git utility for tree depth (python)"
